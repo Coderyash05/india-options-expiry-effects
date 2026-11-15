@@ -1,3 +1,5 @@
+This repository contains the replication code and datasets for the working paper "Expiry-Day Volatility and the Settlement Window" co-authored by Yash Yadav and Vikash Yadav.
+
 # Expiry Moves the Close, Not the Day
 
 [![Tests](https://github.com/vicky123411/india-options-expiry-effects/actions/workflows/tests.yml/badge.svg)](https://github.com/vicky123411/india-options-expiry-effects/actions/workflows/tests.yml)
