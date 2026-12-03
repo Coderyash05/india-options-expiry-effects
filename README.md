@@ -5,7 +5,9 @@ This repository contains the replication code and datasets for the working paper
 [![Tests](https://github.com/vicky123411/india-options-expiry-effects/actions/workflows/tests.yml/badge.svg)](https://github.com/vicky123411/india-options-expiry-effects/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
-Research code for **"Expiry Moves the Close, Not the Day: Natural Experiments from India's Changing Options Expiry Calendar"** (paper in [`paper/main.pdf`](paper/main.pdf)).
+Research code for **"Expiry-Day Volatility and the Settlement Window: Evidence from India's Index-Option Calendar Changes"**.
+- **Final paper draft:** [`paper/expiry_day_volatility_settlement_window.pdf`](paper/expiry_day_volatility_settlement_window.pdf)
+- Earlier working draft ("Expiry Moves the Close, Not the Day"), built from the LaTeX source: [`paper/main.pdf`](paper/main.pdf)
 
 **The question:** do index options expiries make India's stock market more volatile?
 
@@ -81,7 +83,7 @@ If expiry causes volatility, the volatile day should **move when the expiry day 
 ├── scripts/              # run_all.py reproduces every table, figure and number (~10 minutes); descriptives.py, extra_checks.py
 ├── results/              # every estimate as CSV, plus key_numbers.json
 ├── figures/              # figures (PNG and PDF)
-├── paper/                # LaTeX source (Overleaf-ready), tables, main.pdf
+├── paper/                # final paper draft (PDF); LaTeX source of the earlier draft, tables, main.pdf
 ├── manuscript/           # journal version (Word and PDF in manuscript/out/) and SUBMISSION_GUIDE.md
 ├── tests/                # automated checks (calendar vs. exchange files, estimator vs. textbook OLS, no look-ahead)
 │   └── data/             # small expiry-date lists the calendar checks compare against
